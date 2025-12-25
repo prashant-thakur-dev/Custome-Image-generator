@@ -1,0 +1,7 @@
+{
+  "name": "Structura Omni",
+  "description": "The ultimate visual deconstruction and structural diagram tool for everyone. Technical blueprints, student study guides, creator thumbnails, and family planners - all in one unified engine.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
